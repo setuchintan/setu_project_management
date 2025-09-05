@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+
+    <record id="setu_project_management_inherited_edit_project" model="ir.ui.view">
+        <field name="name">setu.project.management.inherited.edit.project</field>
+        <field name="model">project.project</field>
+        <field name="inherit_id" ref="project.edit_project"/>
+        <field name="arch" type="xml">
+            <xpath expr="//sheet/notebook" position="before">
+                <group string="Tracking and Costing">
+                    <group>
+                        <field name="track_costing"/>
+                        <field name="track_duration"/>
+                    </group>
+                </group>
+
+                <group string="Financials">
+                    <group>
+                        <field name="total_duration"/>
+                        <field name="estimated_cost"/>
+                        <field name="actual_cost"/>
+                        <field name="overhead_cost"/>
+                    </group>
+                    <group>
+                        <field name="total_cost"/>
+                        <field name="roi_value"/>
+                        <field name="roi_percent"/>
+                    </group>
+                </group>
+            </xpath>
+        </field>
+    </record>
+
+</odoo>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+
+    <record id="setu_project_status_configuration_tree_view" model="ir.ui.view">
+        <field name="name">setu.project.status.configuration.tree_view</field>
+        <field name="model">setu.project.status.configuration</field>
+        <field name="arch" type="xml">
+            <list string="Project Status Configurations" editable="bottom">
+                <field name="name"/>
+                <field name="start_from"/>
+                <field name="end"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="setu_project_status_configuration_action" model="ir.actions.act_window">
+        <field name="name">Project Status Configurations</field>
+        <field name="res_model">setu.project.status.configuration</field>
+        <field name="view_mode">list</field>
+    </record>
+
+    <menuitem id="setu_project_status_configuration_menu"
+              name="Project Status Configurations"
+              parent="project.menu_project_config"
+              sequence="27"
+              action="setu_project_status_configuration_action"/>
+</odoo>

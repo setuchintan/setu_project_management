@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+
+
+    <record id="setu_project_management_inherited_project_project_stage_view_tree" model="ir.ui.view">
+        <field name="name">setu.project.management.inherited.project.project.stage.view.tree</field>
+        <field name="model">project.project.stage</field>
+        <field name="inherit_id" ref="project.project_project_stage_view_tree"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='name']" position="after">
+                <field name="track_duration"/>
+                <field name="allow_timesheet_entry"/>
+            </xpath>
+        </field>
+    </record>
+
+</odoo>

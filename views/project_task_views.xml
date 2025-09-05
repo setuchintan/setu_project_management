@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+
+    <record id="setu_project_management_inherited_view_task_form2" model="ir.ui.view">
+        <field name="name">setu_project_management_inherited_view_task_form2</field>
+        <field name="model">project.task</field>
+        <field name="inherit_id" ref="project.view_task_form2"/>
+        <field name="arch" type="xml">
+            <xpath expr="//sheet/notebook" position="before">
+                <group string="Tracking and Costing">
+                    <group>
+                        <field name="track_duration"/>
+                        <field name="track_costing"/>
+                    </group>
+                </group>
+
+                <group string="Task Analysis">
+                    <group>
+                        <field name="allocated_hours"/>
+                        <field name="task_duration"/>
+                        <field name="timesheet_duration"/>
+                    </group>
+                    <group>
+                        <field name="estimated_cost"/>
+                        <field name="actual_cost"/>
+                        <field name="roi_value"/>
+                        <field name="roi_percent"/>
+                    </group>
+                </group>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="setu_project_management_inherited_view_task_form2_inherited" model="ir.ui.view">
+        <field name="name">setu.project.management.inherited.view.task.form2.inherited</field>
+        <field name="model">project.task</field>
+        <field name="inherit_id" ref="hr_timesheet.view_task_form2_inherited"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='timesheet_ids']/list/field[@name='name']" position="after">
+                <field name="entry_type_id"/>
+                <field name="employee_hourly_cost" column_invisible="1"/>
+                <field name="total_cost" column_invisible="1"/>
+            </xpath>
+        </field>
+    </record>
+
+</odoo>

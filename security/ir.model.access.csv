@@ -1,0 +1,4 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_setu_task_type,access_setu_task_type,model_setu_task_type,,1,1,1,1
+access_setu_task_entry_type,access_setu_task_entry_type,model_setu_task_entry_type,,1,1,1,1
+access_setu_project_status_configuration,access_setu_project_status_configuration,model_setu_project_status_configuration,,1,1,1,1

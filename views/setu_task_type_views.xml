@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+
+    <record id="setu_task_type_tree_view" model="ir.ui.view">
+        <field name="name">setu.task.type.tree.view</field>
+        <field name="model">setu.task.type</field>
+        <field name="arch" type="xml">
+            <list string="Task Types" editable="bottom">
+                <field name="name"/>
+                <field name="track_costing"/>
+                <field name="track_duration"/>
+                <field name="is_overhead"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="setu_task_type_action" model="ir.actions.act_window">
+        <field name="name">Task Types</field>
+        <field name="res_model">setu.task.type</field>
+        <field name="view_mode">list</field>
+    </record>
+
+    <menuitem id="menu_setu_task_type_root"
+              name="Task Types"
+              parent="project.menu_project_config"
+              action="setu_task_type_action"
+              sequence="10"/>
+</odoo>
